@@ -1,8 +1,8 @@
-# Hydra-Quant Current Status — July 25, 2026
+# Hydra-Quant Current Status — October 31, 2026
 
 ## Document Purpose
 
-This document records the verified implementation and project-operations status of Hydra-Quant as of July 25, 2026.
+This document records the verified implementation and project-operations status of Hydra-Quant as of October 31, 2026.
 
 It identifies:
 
@@ -72,12 +72,16 @@ This document also uses the following operational labels:
 
 ## Checkpoint Summary
 
-* **Checkpoint date:** July 25, 2026
-* **Project phase:** Foundation completed; verification and domain foundation next
+* **Checkpoint date:** October 31, 2026
+* **Project phase:** R1 — Verification and Domain Foundation
 * **Completed roadmap milestone:** R0 — Project and Documentation Foundation
 * **R0 delivery status:** Completed
-* **Next roadmap milestone:** R1 — Verification and Domain Foundation
-* **R1 delivery status:** Not started
+* **Current roadmap milestone:** R1 — Verification and Domain Foundation
+* **R1 delivery status:** In progress — kickoff and decision preparation
+* **R1 implementation status:** Not yet started
+* **Approved R1 kickoff baseline:** `ddf9667`
+* **Active coding agent:** Codex CLI
+* **Dormant coding agent:** Claude Code
 * **Primary language:** C++20
 * **Primary platform:** Ubuntu Linux
 * **Primary interaction model:** Command line and Cursor IDE
@@ -88,9 +92,21 @@ This document also uses the following operational labels:
 * **Secondary recruiting objective:** Summer 2027 backend-infrastructure internship
 * **Fall 2026 semester start:** August 17, 2026
 
-The project currently provides a minimal C++20 foundation, a documented development workflow, and isolated Codex and Claude Code environments.
+### R1 Kickoff and Worktree Synchronization
 
-It does not yet provide a functional market-data, trading, backtesting, risk, execution, or portfolio platform.
+On October 30, 2026, the trusted and active Codex worktrees were verified and synchronized to the approved baseline commit `ddf9667`.
+
+* **Trusted worktree:** `/home/angelo/projects/hydra-core` — branch `main` — commit `ddf9667` — clean.
+* **Codex worktree:** `/home/angelo/projects/hydra-codex` — branch `agent/codex` — commit `ddf9667` — clean.
+* **Claude worktree:** `/home/angelo/projects/hydra-claude` — branch `agent/claude` — commit `e07932f` — retained and dormant.
+
+The Codex branch was synchronized through a fast-forward merge from `main`, without creating a merge commit or modifying the trusted branch.
+
+R1 has entered kickoff and technical decision preparation. Implementation has not yet started, and no R1 deliverables have been verified.
+
+The current project remains a minimal C++20 foundation with GNU Make, documented architecture, an established development workflow, and isolated agent worktrees.
+
+Automated testing, typed trading-domain values, market-data ingestion, deterministic replay, strategy execution, risk management, execution simulation, and portfolio accounting remain unimplemented.
 
 ## Development Environment
 
@@ -780,16 +796,16 @@ R0 exit criteria were satisfied because:
 * the public repository accurately describes the project;
 * Claude Code is installed, authenticated, and safely configured;
 * the Claude worktree and `agent/claude` branch exist;
-* the Codex and Claude branches were synchronized from approved baseline `78c3801`;
+* the Codex and Claude branches were synchronized from the then-approved R0 baseline `78c3801`;
 * agent isolation was verified;
 * the current project builds successfully;
 * the trusted worktree contained no unintended files.
 
 ### R1 — Verification and Domain Foundation
 
-**Delivery status: Not started**
+**Delivery status: In progress — kickoff and decision preparation**
 
-R1 is the next milestone.
+R1 is the current milestone. Technical decisions and implementation planning are underway. No R1 code or automated tests have been integrated.
 
 Its planned initial focus is:
 
@@ -1104,7 +1120,7 @@ This July 25, 2026 checkpoint is considered fully recorded because:
 
 R0 is **Completed**.
 
-R1 remains **Not started** until its planning and first approved verification task begin.
+R1 is **In progress — kickoff and decision preparation** as of October 31, 2026. Implementation and verification deliverables have not yet started.
 
 ## Status Update Rules
 

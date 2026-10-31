@@ -94,7 +94,7 @@ The project now has:
 * a verified common agent baseline;
 * a working warning-as-error build.
 
-R1 — Verification and Domain Foundation is the next milestone and remains **Not started**.
+R1 — Verification and Domain Foundation is the current milestone and is **In progress** (kickoff and decision preparation; implementation not yet started).
 
 ## Roadmap Principles
 
@@ -197,7 +197,7 @@ Agent-generated work must not enter the trusted branch without:
 | Milestone                                           | Target window         | Delivery status | Primary outcome                                               |
 | --------------------------------------------------- | --------------------- | --------------: | ------------------------------------------------------------- |
 | R0 — Project and Documentation Foundation           | July 2026             |       Completed | Trusted project foundation and authoritative documentation    |
-| R1 — Verification and Domain Foundation             | Late July–August 2026 |     Not started | Automated testing and initial typed domain values             |
+| R1 — Verification and Domain Foundation             | October–November 2026 |     In progress | Automated testing and initial typed domain values             |
 | R2 — Deterministic Data and Replay Slice            | August–October 2026   |     Not started | First recruiting-ready end-to-end deterministic demonstration |
 | R3 — Fall 2026 Stabilization and Recruiting Support | October–December 2026 |     Not started | Stable public milestone and interview-ready project narrative |
 | R4 — Strategy, Risk, and Order Lifecycle            | January–May 2027      |     Not started | Deterministic strategy-to-approved-order path                 |
@@ -206,6 +206,8 @@ Agent-generated work must not enter the trusted branch without:
 | R7 — Platform Consolidation                         | July–December 2028    |     Not started | Coherent portfolio-grade 2026–2028 platform release           |
 
 Target windows may overlap where documentation, testing, recruiting, and implementation proceed together.
+
+**Schedule note:** Target windows for R2 and later milestones are provisional and will be reassessed based on verified milestone completion and academic workload.
 
 ## R0 — Project and Documentation Foundation
 
@@ -297,11 +299,11 @@ The following do not belong in this milestone:
 
 ### Target window
 
-Late July through August 2026
+October–November 2026
 
 ### Delivery status
 
-**Not started**
+**In progress**
 
 ### Objective
 
