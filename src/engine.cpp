@@ -7,7 +7,7 @@ namespace hydra {
     void CoreEngine::run_diagnostics() {
         std::cout << "=====================================" << std::endl;
         std::cout << "HYDRA ENGINE STATE: " << system_state << std::endl;
-        std::cout << "POSIX Memory & Thread Pools: Ready" << std::endl;
+        std::cout << "Core engine scaffold initialized." << std::endl;
         std::cout << "=====================================" << std::endl;
     }
 }
