@@ -8,8 +8,11 @@ Hydra-Quant is not presented as a profitable trading system. It is a systems-eng
 
 ## Current Status
 
-* **Project phase:** R0 foundation completed; R1 verification and domain foundation next
-* **Checkpoint:** July 25, 2026
+* **Project phase:** R1 — Verification and Domain Foundation
+* **Checkpoint:** October 31, 2026
+* **R0 delivery status:** Completed
+* **R1 delivery status:** In progress — kickoff and decision preparation
+* **R1 implementation status:** Not yet started
 * **Primary language:** C++20
 * **Primary development environment:** Ubuntu Linux
 * **Repository:** `angelodiazz/hydra-quant`
@@ -31,7 +34,9 @@ The repository currently includes:
 
 R0 — Project and Documentation Foundation was completed on July 25, 2026.
 
-R1 — Verification and Domain Foundation is the next milestone and has not yet started.
+R1 — Verification and Domain Foundation is the current milestone.
+
+The milestone entered kickoff and technical decision preparation on October 31, 2026. Implementation and verification deliverables have not yet started.
 
 The major trading-platform subsystems are **not yet implemented**. Market-data ingestion, deterministic replay, strategy execution, risk management, order management, execution simulation, portfolio accounting, automated testing, and performance benchmarking remain future work.
 
@@ -243,35 +248,44 @@ Planned testing work includes:
 
 No test-coverage, latency, throughput, or scalability claims should be made until the relevant tooling, methodology, and measurements exist.
 
+
 ## Roadmap Summary
 
-### Summer 2026: Foundation
+### R0 — Project and Documentation Foundation
 
-Before Fall 2026 classes begin on August 17, 2026, development is concentrated on:
+Status: Completed July 25, 2026.
 
-* beginning R1 planning;
-* evaluating and selecting an automated C++ test framework;
-* confirming the R1 dependency and build-system direction;
-* integrating the first automated tests;
-* defining and testing the first minimal domain values;
-* adding domain invariant tests;
-* beginning the deterministic-data slice after the R1 foundation is established;
-* maintaining reviewable Git history.
+- Established the C++20 and Linux development environment.
+- Configured reproducible GNU Make builds.
+- Established repository governance and isolated worktrees.
+- Completed foundational architecture and project documentation.
 
-### Fall 2026: Recruiting Milestone
+### R1 — Verification and Domain Foundation
 
-Once classes begin, development will continue at a reduced and sustainable pace.
+Status: In progress — kickoff and decision preparation.
 
-The Fall 2026 objective is an early, presentable system slice demonstrating:
+The current milestone focuses on:
 
-* clean C++20 organization;
-* documented component boundaries;
-* deterministic input processing;
-* meaningful automated tests;
-* a reproducible command-line demonstration;
-* accurate documentation of implemented and missing behavior.
+- Selecting an automated C++ test framework.
+- Confirming the build-system and dependency strategy.
+- Establishing automated behavior and failure-path tests.
+- Defining initial typed trading-domain values.
+- Implementing domain invariant validation.
+- Maintaining reproducible, warning-clean builds.
 
-This milestone is prioritized for Summer 2027 recruiting. Completion of the entire platform is not required.
+### R2 — Deterministic Data and Replay Slice
+
+Status: Not started.
+
+The next implementation milestone will focus on:
+
+- Market-data ingestion.
+- Input parsing and validation.
+- Data normalization.
+- Deterministic event replay.
+- Observable and reproducible system output.
+
+Milestone schedules will be reassessed based on verified progress, technical dependencies, and academic workload.
 
 ### 2027: Platform Expansion
 
@@ -322,7 +336,7 @@ Hydra-Quant uses shared, agent-neutral documentation for project direction and a
 
 At the July 25, 2026 checkpoint, the shared documentation foundation, Codex environment, Claude Code environment, agent-specific governance, isolated worktrees, and parallel-agent workflow are established.
 
-R0 is complete. R1 is the next milestone.
+R0 is complete. R1 is the current milestone and has entered kickoff and decision preparation. Implementation has not yet started.
 
 Repository governance files take precedence over abbreviated workflow descriptions in this README.
 
