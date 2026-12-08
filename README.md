@@ -58,7 +58,7 @@ The primary engineering goals are to:
 * introduce concurrency only after ownership and synchronization requirements are understood;
 * measure performance before making latency or throughput claims;
 * maintain documentation that accurately reflects the implementation;
-* produce presentable milestones for Summer 2027 quantitative-development and backend-infrastructure internship recruiting.
+* establish verifiable engineering milestones that demonstrate progressive technical development.
 
 ## Why the Project Exists
 
@@ -84,7 +84,7 @@ Development follows a learning-first process. Agent-generated or agent-assisted 
 
 ### Portfolio development
 
-Hydra-Quant is intended to become Angelo Diaz's primary systems-programming portfolio project for Summer 2027 internship recruiting and continued undergraduate development through Spring 2028.
+Hydra-Quant is a long-term systems engineering project intended to demonstrate progressive development in modern C++, quantitative infrastructure, software architecture, and performance-oriented engineering throughout undergraduate studies.
 
 Portfolio value must come from engineering evidence rather than unsupported claims. Expected evidence includes:
 
